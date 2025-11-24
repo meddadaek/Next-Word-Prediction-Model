@@ -1,8 +1,8 @@
 # 🚀 Next Word Prediction Model
 
 
-# 👤 Built by
-# MEDDAD AEK
+👤 Built by
+  MEDDAD AEK
 
 If this project helped you, please give it a ⭐ on GitHub — it motivates me to build more cool stuff!
 
@@ -10,7 +10,7 @@ If this project helped you, please give it a ⭐ on GitHub — it motivates me t
 
 A TensorFlow/Keras project that trains a deep learning model to predict the next word in a sequence, using a text dataset and an Embedding + LSTM architecture.
 
-📌 Project Overview
+# 📌 Project Overview
 
 This project trains a neural network to predict the next word based on previous words (1-word context).
 It uses:
@@ -27,7 +27,7 @@ Categorical cross-entropy training
 
 The dataset used in this notebook is a cleaned text version of Metamorphosis (or any text you provide).
 
-🧠 Model Architecture
+# 🧠 Model Architecture
 
 The model is a Sequential Keras model built with:
 
@@ -39,13 +39,15 @@ Dense + ReLU layer — additional nonlinear processing
 
 Output Dense layer (softmax) — outputs probability distribution over vocabulary
 
-📂 Project Structure
+# 📂 Project Structure
+
 ├── tokenizer1.pkl        # Saved tokenizer
 ├── metamorphosis_clean.txt  # Input dataset (example)
 ├── Next_Word_Prediction.ipynb
 └── README.md
 
-🛠️ How It Works
+# 🛠️ How It Works
+
 1️⃣ Load and Clean the Dataset
 
 Reads text file line by line
@@ -81,7 +83,7 @@ to_categorical(y, num_classes=vocab_size)
 
 The model is trained for multiple epochs, with checkpoint saving enabled.
 
-🔮 Using the Model for Prediction
+# 🔮 Using the Model for Prediction
 
 After loading tokenizer & model:
 
@@ -97,7 +99,7 @@ Example:
 
 predict_next_word(model, tokenizer, "he turned")
 
-📈 Training Notes
+# 📈 Training Notes
 
 You may see a warning for saving .h5 models — this is normal; Keras recommends .keras format.
 
@@ -113,7 +115,7 @@ more epochs
 
 bigger text corpus
 
-🤝 Contributing
+# 🤝 Contributing
 
 Feel free to fork, optimize, and experiment with:
 
@@ -125,7 +127,8 @@ GRU or Transformer-based models
 
 Beam search prediction
 
-✔️ Requirements
+# ✔️ Requirements
+
 tensorflow
 keras
 numpy
